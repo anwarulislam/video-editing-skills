@@ -15,6 +15,10 @@ Ten agent skills from the workflow in Ash Senpai’s **EDIT10** guide. Start wit
 | 09 | [MMAudio](skills/mmaudio) | Sync one soft tap to the cup touching the table. |
 | 10 | [ACE-Step 1.5](skills/acestep) | Generate a quiet instrumental bed for narration. |
 
+## Original contributors
+
+[Matt Penny (@matt-j-penny)](https://github.com/matt-j-penny) created Rough Cut, Free B-roll, Motion Graphics and Storyboard. See [his commits in this repository](https://github.com/anwarulislam/video-editing-skills/commits/main/?author=matt-j-penny) and the [full contributor list with project credits](CONTRIBUTORS.md).
+
 ## Use one skill
 
 Clone this repository and review the selected folder. From the clone, copy it into your Claude Code project. Replace the example project path and skill name as needed.
