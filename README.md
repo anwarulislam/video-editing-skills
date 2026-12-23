@@ -36,3 +36,5 @@ Review each skill’s dependencies before running scripts. Apps, models, API ser
 See [contributors and pinned sources](CONTRIBUTORS.md) for all ten imports. Seven skills come directly from upstream. Entries 07–09 pair new instructions with original reference files. The ACE-Step script is marked executable here.
 
 Keep this collection private pending redistribution permission for Matt Penny’s first four projects, which lack an explicit license at the imported revisions. Other imports retain their own license files. MMAudio checkpoint terms differ from its code license.
+
+Rough Cut and Free B-roll bundle their shared ContentAgent reference documents so each folder works independently.

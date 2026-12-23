@@ -61,3 +61,9 @@ Rex Cheng
 Skill · `.claude/skills/acestep` → [acestep](skills/acestep)
 
 Sayo, Gong Junmin
+
+## [ContentAgent](https://github.com/matt-j-penny/ContentAgent/tree/38816d46426f442bc35e472b56f125d4e1ab7a48/knowledge)
+
+Shared references for Rough Cut and Free B-roll replace six dangling symlinks. No explicit root license found.
+
+Matt Penny
